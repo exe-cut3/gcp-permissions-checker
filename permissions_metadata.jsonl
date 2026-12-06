@@ -2035,9 +2035,9 @@
 {"name":"bigquerymigration.translation.translate","title":"Translate Queries","description":"Translate Queries","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigquerymigration.workflows.create","title":"Create workflows","description":"Create workflows","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigquerymigration.workflows.delete","title":"Delete workflows","description":"Delete workflows","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"bigquerymigration.workflows.enableAiOutputTypes","title":"Enable AI output types","description":"Enable AI output types","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"bigquerymigration.workflows.enableLineageOutputTypes","title":"Enable Lineage output types","description":"Enable Lineage output types","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"bigquerymigration.workflows.enableOutputTypePermissions","title":"Enable output type permissions","description":"Enable output type permissions","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"bigquerymigration.workflows.enableAiOutputTypes","title":"Enable AI output types","description":"Enable AI output types (Deprecated: use Custom Organization Policies instead)","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"bigquerymigration.workflows.enableLineageOutputTypes","title":"Enable Lineage output types","description":"Enable Lineage output types (Deprecated: use Custom Organization Policies instead)","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"bigquerymigration.workflows.enableOutputTypePermissions","title":"Enable output type permissions","description":"Enable output type permissions (Deprecated: use Custom Organization Policies instead)","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigquerymigration.workflows.get","title":"Get workflows","description":"Get workflows","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigquerymigration.workflows.list","title":"List workflows","description":"List workflows","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigquerymigration.workflows.orchestrateTask","title":"Orchestrate tasks","description":"Orchestrate tasks","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -2133,9 +2133,9 @@
 {"name":"bigtable.materializedViews.sampleRowKeys","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigtable.materializedViews.setIamPolicy","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigtable.materializedViews.update","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"bigtable.memoryLayers.get","stage":"BETA","customRolesSupportLevel":"TESTING"}
-{"name":"bigtable.memoryLayers.list","stage":"BETA","customRolesSupportLevel":"TESTING"}
-{"name":"bigtable.memoryLayers.update","stage":"BETA","customRolesSupportLevel":"TESTING"}
+{"name":"bigtable.memoryLayers.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"bigtable.memoryLayers.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"bigtable.memoryLayers.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigtable.schemaBundles.create","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigtable.schemaBundles.delete","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigtable.schemaBundles.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -2305,14 +2305,19 @@
 {"name":"ces.appVersions.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"ces.appVersions.restore","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"ces.apps.create","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"ces.apps.createTagBinding","title":"Create Tag Binding on App","description":"Create Tag Binding on App","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"ces.apps.delete","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"ces.apps.deleteTagBinding","title":"Delete Tag Binding on App","description":"Delete Tag Binding on App","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"ces.apps.export","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"ces.apps.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"ces.apps.import","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"ces.apps.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"ces.apps.listEffectiveTags","title":"List Effective Tags on App","description":"List Effective Tags on App","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"ces.apps.listTagBindings","title":"List Tag Bindings on App","description":"List Tag Bindings on App","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"ces.apps.runEvaluation","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"ces.apps.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"ces.arcSessions.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"ces.arcSessions.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"ces.assistantSessions.create","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"ces.assistantSessions.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"ces.assistantSessions.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -2416,6 +2421,7 @@
 {"name":"chronicle.caseAlerts.get","title":"Get Case Alert.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.caseAlerts.metadataUpdate","title":"Update Case Alert Metadata.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.caseAlerts.move","title":"Move Case Alert.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"chronicle.caseAlerts.operatePlaybook","title":"Operate Playbooks on Case Alert.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.caseAlerts.removeTag","title":"Remove Case Alert Tag.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.caseAlerts.updateSla","title":"Update Case Alert SLA.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.caseAlerts.updateTag","title":"Update Case Alert Tag.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -2443,6 +2449,7 @@
 {"name":"chronicle.cases.countPriorities","title":"Get Case counts","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.cases.generateReport","title":"Generate Case Report","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.cases.get","title":"Get Case","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"chronicle.cases.operatePlaybook","title":"Operate Playbooks on Case","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.cases.removeTag","title":"Remove Case Tag","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.cases.reopen","title":"Reopen Case","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.cases.update","title":"Update Case","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -2622,9 +2629,9 @@
 {"name":"chronicle.featuredContentNativeDashboards.get","title":"Get Dashboard Content","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.featuredContentNativeDashboards.install","title":"Install Dashboard Content","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.featuredContentNativeDashboards.list","title":"List Dashboard Contents","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"chronicle.featuredContentPlaybooks.get","title":"Get Featured Content Playbook","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"chronicle.featuredContentPlaybooks.install","title":"Install Featured Content Playbook","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"chronicle.featuredContentPlaybooks.list","title":"List Featured Content Playbooks","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"chronicle.featuredContentPlaybooks.get","title":"Get Featured Content Playbook","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"chronicle.featuredContentPlaybooks.install","title":"Install Featured Content Playbook","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"chronicle.featuredContentPlaybooks.list","title":"List Featured Content Playbooks","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.featuredContentRules.list","title":"List Featured Content Rules","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.featuredContentSearchQueries.get","title":"Get Search Query Content","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.featuredContentSearchQueries.install","title":"Install Search Query Content","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -2952,6 +2959,11 @@
 {"name":"chronicle.referenceLists.list","title":"List Reference Lists","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.referenceLists.update","title":"Update Reference List","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.referenceLists.verifyReferenceList","title":"Verify Reference List","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"chronicle.remediationActionExecutions.get","title":"Get RemediationActionExecution.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"chronicle.remediationActions.get","title":"Get RemediationAction.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"chronicle.remediationPlans.create","title":"Create RemediationPlan.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"chronicle.remediationPlans.execute","title":"Execute RemediationPlan.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"chronicle.remediationPlans.get","title":"Get RemediationPlan.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.remoteAgents.delete","title":"Delete Remote Agent.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.remoteAgents.get","title":"Get Remote Agent.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"chronicle.remoteAgents.update","title":"Update Remote Agent.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -5019,6 +5031,8 @@
 {"name":"compute.networkEndpointGroups.listEffectiveTags","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.networkEndpointGroups.listTagBindings","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.networkEndpointGroups.use","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"compute.networkLocationBindings.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"compute.networkLocationBindings.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.networkProfiles.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.networkProfiles.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.networks.access","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -5567,8 +5581,8 @@
 {"name":"compute.vmExtensionPolicies.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.vmExtensionPolicies.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.vmExtensionPolicies.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"compute.vmExtensions.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"compute.vmExtensions.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"compute.vmExtensions.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"compute.vmExtensions.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.vpnGateways.create","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.vpnGateways.createTagBinding","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.vpnGateways.delete","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -5666,9 +5680,13 @@
 {"name":"config.terraformversions.get","title":"Get a Terraform Version","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"config.terraformversions.list","title":"List Terraform Versions","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.fleetPackages.create","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.fleetPackages.createTagBinding","title":"Create tag binding for fleetPackages","description":"Create tag binding for fleetPackages","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.fleetPackages.delete","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.fleetPackages.deleteTagBinding","title":"Delete tag binding for fleetPackages","description":"Delete tag binding for fleetPackages","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.fleetPackages.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.fleetPackages.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.fleetPackages.listEffectiveTags","title":"List effective tags for fleetPackages","description":"List effective tags for fleetPackages","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.fleetPackages.listTagBindings","title":"List tag bindings for fleetPackages","description":"List tag bindings for fleetPackages","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.fleetPackages.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.locations.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.locations.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -5682,9 +5700,13 @@
 {"name":"configdelivery.releases.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.releases.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.resourceBundles.create","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.resourceBundles.createTagBinding","title":"Create tag binding for resourceBundles","description":"Create tag binding for resourceBundles","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.resourceBundles.delete","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.resourceBundles.deleteTagBinding","title":"Delete tag binding for resourceBundles","description":"Delete tag binding for resourceBundles","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.resourceBundles.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.resourceBundles.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.resourceBundles.listEffectiveTags","title":"List effective tags for resourceBundles","description":"List effective tags for resourceBundles","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.resourceBundles.listTagBindings","title":"List tag bindings for resourceBundles","description":"List tag bindings for resourceBundles","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.resourceBundles.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.rollouts.abort","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.rollouts.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -7994,6 +8016,8 @@
 {"name":"discoveryengine.engines.create","title":"Create engine","description":"Create an engine","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.createEngineUserData","title":"Create Engine User Data","description":"Create Engine User Data based on End User Credentials","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.delete","title":"Delete engine","description":"Delete an engine","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"discoveryengine.engines.discoverAgents","title":"Discover agents","description":"Discover agents","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"discoveryengine.engines.discoverMcpServers","title":"Discover Mcp Servers","description":"Discover Mcp Servers","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.generateMemories","title":"Generate Memories","description":"Generate Memories based on End User Credentials","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.generatePersonalContext","title":"Generate Personal Context","description":"Generate Personal Context based on End User Credentials","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.get","title":"Get engine","description":"Get a engine under a collection","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -8001,8 +8025,12 @@
 {"name":"discoveryengine.engines.getIamPolicy","title":"Get an engine's IAM policy","description":"Get an engine's IAM policy","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.getPersonalContext","title":"Get Personal Context","description":"Get Personal Context based on End User Credentials","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.list","title":"List engines","description":"List engines under a collection","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"discoveryengine.engines.notifyProcurementContacts","title":"Notify procurement contacts","description":"Notify procurement contacts","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.pause","title":"Pause recommendation Engine","description":"Pause a recommendation engine under a collection","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.resume","title":"Resume recommendation engine","description":"Resume an engine serving config under a collection","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"discoveryengine.engines.retrieveRequestableAgent","title":"Retrieve requestable agent","description":"Retrieve requestable agent","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"discoveryengine.engines.retrieveRequestableAgents","title":"Retrieve requestable agents","description":"Retrieve requestable agents","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"discoveryengine.engines.retrieveRequestedAgents","title":"Retrieve requested agents","description":"Retrieve requested agents","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.setIamPolicy","title":"Set an engine's IAM policy","description":"Set an engine's IAM policy","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.tune","title":"Tune recommendation engine","description":"Tune an engine under a collection","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.update","title":"Update engine","description":"Update an engine","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -8652,15 +8680,27 @@
 {"name":"externalexposure.scanMetrics.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.affectedResources.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.affectedResources.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.exclusionWindows.createTagBinding","title":"Create tag binding for ExclusionWindows","description":"Create a tag binding on an ExclusionWindow","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.exclusionWindows.deleteTagBinding","title":"Delete tag binding for ExclusionWindows","description":"Delete a tag binding on an ExclusionWindow","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.exclusionWindows.listEffectiveTags","title":"List effective tags for ExclusionWindows","description":"List effective tags on an ExclusionWindow","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.exclusionWindows.listTagBindings","title":"List tag bindings for ExclusionWindows","description":"List tag bindings on an ExclusionWindow","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experimentTemplates.create","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experimentTemplates.createTagBinding","title":"Create tag binding for ExperimentTemplates","description":"Create a tag binding on an ExperimentTemplate","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experimentTemplates.delete","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experimentTemplates.deleteTagBinding","title":"Delete tag binding for ExperimentTemplates","description":"Delete a tag binding on an ExperimentTemplate","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experimentTemplates.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experimentTemplates.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experimentTemplates.listEffectiveTags","title":"List effective tags for ExperimentTemplates","description":"List effective tags on an ExperimentTemplate","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experimentTemplates.listTagBindings","title":"List tag bindings for ExperimentTemplates","description":"List tag bindings on an ExperimentTemplate","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experimentTemplates.update","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experiments.create","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experiments.createTagBinding","title":"Create tag binding for Experiments","description":"Create a tag binding on an Experiment","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experiments.delete","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experiments.deleteTagBinding","title":"Delete tag binding for Experiments","description":"Delete a tag binding on an Experiment","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experiments.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experiments.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experiments.listEffectiveTags","title":"List effective tags for Experiments","description":"List effective tags on an Experiment","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experiments.listTagBindings","title":"List tag bindings for Experiments","description":"List tag bindings on an Experiment","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experiments.update","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.locations.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.locations.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -8671,9 +8711,13 @@
 {"name":"faulttesting.validationResources.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.validationResources.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.validations.create","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.validations.createTagBinding","title":"Create tag binding for Validations","description":"Create a tag binding on a Validation","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.validations.delete","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.validations.deleteTagBinding","title":"Delete tag binding for Validations","description":"Delete a tag binding on a Validation","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.validations.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.validations.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.validations.listEffectiveTags","title":"List effective tags for Validations","description":"List effective tags on a Validation","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.validations.listTagBindings","title":"List tag bindings for Validations","description":"List tag bindings on a Validation","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"fcmdata.deliverydata.list","title":"List Delivery Data","description":"List the Delivery Data for a Firebase app.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"file.backups.create","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"file.backups.createTagBinding","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
