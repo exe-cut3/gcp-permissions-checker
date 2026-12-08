@@ -90,10 +90,10 @@
 {"name":"agentregistry.skills.search","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"agentregistry.skills.setIamPolicy","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"agentregistry.skills.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"aiplatform.agentAnomalyDetectionScopes.create","title":"Create AgentAnomalyDetectionScope","description":"Create AgentAnomalyDetectionScope","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"aiplatform.agentAnomalyDetectionScopes.delete","title":"Delete AgentAnomalyDetectionScope","description":"Delete AgentAnomalyDetectionScope","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"aiplatform.agentAnomalyDetectionScopes.get","title":"Get AgentAnomalyDetectionScope","description":"Get AgentAnomalyDetectionScope","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"aiplatform.agentAnomalyDetectionScopes.list","title":"List AgentAnomalyDetectionScopes","description":"List AgentAnomalyDetectionScopes","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.agentAnomalyDetectionScopes.create","title":"Create AgentAnomalyDetectionScope","description":"Create AgentAnomalyDetectionScope","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.agentAnomalyDetectionScopes.delete","title":"Delete AgentAnomalyDetectionScope","description":"Delete AgentAnomalyDetectionScope","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.agentAnomalyDetectionScopes.get","title":"Get AgentAnomalyDetectionScope","description":"Get AgentAnomalyDetectionScope","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.agentAnomalyDetectionScopes.list","title":"List AgentAnomalyDetectionScopes","description":"List AgentAnomalyDetectionScopes","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.agentExamples.create","title":"Create agent example","description":"Create agent example","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.agentExamples.delete","title":"Delete agent example","description":"Delete agent example","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.agentExamples.get","title":"Get agent example","description":"Get agent example","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -109,14 +109,15 @@
 {"name":"aiplatform.agents.get","title":"Get agent","description":"Get agent","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.agents.getIamPolicy","title":"Get access control policy for Agents","description":"Get access control policy for Agents","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.agents.list","title":"List agents under an app","description":"List agents under an app","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.agents.search","title":"Search agents","description":"Search the agents that the caller has access to","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.agents.suspend","title":"Suspend agent","description":"Suspend agent","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.agents.unsuspend","title":"Unsuspend agent","description":"Unsuspend agent","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.agents.update","title":"Update agent","description":"Update agent","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"aiplatform.analyzedInvocations.get","title":"Get AnalyzedInvocation","description":"Get AnalyzedInvocation","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.analyzedInvocations.get","title":"Get AnalyzedInvocation","description":"Get AnalyzedInvocation","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.analyzedInvocations.list","title":"List AnalyzedInvocations","description":"List AnalyzedInvocations","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"aiplatform.analyzedSessions.aggregate","title":"Aggregate AnalyzedSessions","description":"Aggregate AnalyzedSessions","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"aiplatform.analyzedSessions.get","title":"Get AnalyzedSession","description":"Get AnalyzedSession","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"aiplatform.analyzedSessions.list","title":"List AnalyzedSessions","description":"List AnalyzedSessions","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.analyzedSessions.aggregate","title":"Aggregate AnalyzedSessions","description":"Aggregate AnalyzedSessions","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.analyzedSessions.get","title":"Get AnalyzedSession","description":"Get AnalyzedSession","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.analyzedSessions.list","title":"List AnalyzedSessions","description":"List AnalyzedSessions","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.annotationSpecs.create","title":"Create annotation specs","description":"Create annotation specs","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.annotationSpecs.delete","title":"Delete annotation specs","description":"Delete annotation specs","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.annotationSpecs.get","title":"Get annotation specs","description":"Get annotation specs","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -213,11 +214,13 @@
 {"name":"aiplatform.endpoints.delete","title":"Delete endpoints","description":"Delete endpoints","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.endpoints.deploy","title":"Deploy models to endpoints","description":"Deploy models to endpoints","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.endpoints.explain","title":"Perform online explanations via endpoints","description":"Perform online explanations via endpoints","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.endpoints.fetchPublisherModelConfig","title":"Fetch the publisher model config","description":"Fetch the publisher model config","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.endpoints.get","title":"Get endpoints","description":"Get endpoints","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.endpoints.getIamPolicy","title":"Get access control policy for endpoints","description":"Get access control policy for endpoints","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.endpoints.list","title":"List endpoints under a project","description":"List endpoints","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.endpoints.predict","title":"Perform online predictions via endpoints","description":"Perform online predictions via endpoints","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.endpoints.setIamPolicy","title":"Set access control policy for endpoints","description":"Set access control policy for endpoints","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.endpoints.setPublisherModelConfig","title":"Set publisher model config","description":"Set publisher model config","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.endpoints.undeploy","title":"Undeploy models from endpoints","description":"Undeploy models from endpoints","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.endpoints.update","title":"Update endpoints","description":"Update endpoints","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.entityTypes.create","title":"Create entity types","description":"Create entity types under a featurestore","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -376,6 +379,11 @@
 {"name":"aiplatform.memories.list","title":"List Memories","description":"List Memories","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.memories.retrieve","title":"Retrieve Memories","description":"Retrieve Memories","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.memories.update","title":"Update Memory","description":"Update Memory","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.memoryBanks.create","title":"Create Memory Bank","description":"Create Memory Bank","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.memoryBanks.delete","title":"Delete Memory Bank","description":"Delete Memory Bank","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.memoryBanks.get","title":"Get Memory Bank","description":"Get Memory Bank","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.memoryBanks.list","title":"List Memory Banks","description":"List Memory Banks under a Location","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.memoryBanks.update","title":"Update Memory Bank","description":"Update Memory Bank","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.memoryRevisions.get","title":"Get Memory Revision","description":"Get Memory Revision","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.memoryRevisions.list","title":"List Memory Revisions under a Memory","description":"List Memory Revisions under a Memory","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.memoryRevisions.rollback","title":"Rollback Memory to a revision","description":"Rollback Memory to a revision","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -421,11 +429,11 @@
 {"name":"aiplatform.models.list","title":"List models under a project","description":"List models under a project","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.models.update","title":"Update models","description":"Update models","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.models.upload","title":"Upload model artifacts","description":"Upload model artifacts","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"aiplatform.monitoredAgents.clearTrainingData","title":"Clear MonitoredAgent Training Data","description":"Clear the trained model artifacts for a MonitoredAgent","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"aiplatform.monitoredAgents.disable","title":"Disable MonitoredAgent","description":"Disable MonitoredAgent","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"aiplatform.monitoredAgents.enable","title":"Enable MonitoredAgent","description":"Enable MonitoredAgent","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"aiplatform.monitoredAgents.get","title":"Get MonitoredAgent","description":"Get MonitoredAgent","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"aiplatform.monitoredAgents.list","title":"List MonitoredAgents","description":"List MonitoredAgents","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.monitoredAgents.clearTrainingData","title":"Clear MonitoredAgent Training Data","description":"Clear the trained model artifacts for a MonitoredAgent","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.monitoredAgents.disable","title":"Disable MonitoredAgent","description":"Disable MonitoredAgent","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.monitoredAgents.enable","title":"Enable MonitoredAgent","description":"Enable MonitoredAgent","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.monitoredAgents.get","title":"Get MonitoredAgent","description":"Get MonitoredAgent","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.monitoredAgents.list","title":"List MonitoredAgents","description":"List MonitoredAgents","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.nasJobs.cancel","title":"Cancel NAS jobs","description":"Cancel NAS jobs","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.nasJobs.create","title":"Create NAS jobs","description":"Create NAS jobs","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.nasJobs.delete","title":"Delete NAS jobs","description":"Delete NAS jobs","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -502,6 +510,8 @@
 {"name":"aiplatform.reasoningEngines.query","title":"Execute a query using Reasoning Engine","description":"Execute a query using Reasoning Engine","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.reasoningEngines.setIamPolicy","title":"Set access control policy for Reasoning Engines","description":"Set access control policy for Reasoning Engines","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.reasoningEngines.update","title":"Update Reasoning Engine","description":"Update Reasoning Engine","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.responses.delete","title":"Delete Responses","description":"Delete Endpoint Responses","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.responses.get","title":"Get Responses","description":"Get Endpoint Responses","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.sandboxEnvironments.create","title":"Create a sandbox environment","description":"Create a sandbox environment","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.sandboxEnvironments.delete","title":"Delete a sandbox environment","description":"Delete a sandbox environment","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.sandboxEnvironments.execute","title":"Execute a request in a sandbox environment","description":"Execute a request in a sandbox environment","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -588,6 +598,10 @@
 {"name":"aiplatform.tuningJobs.optimizePrompt","title":"Optimize prompt","description":"Optimize prompt","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.tuningJobs.validateReinforcementTuningReward","title":"Validate reinforcement tuning reward","description":"Validates a reward on a given example","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.tuningJobs.vertexTune","title":"Agent Platform Tuning GenAI tuning jobs","description":"Agent Platform Tuning GenAI tuning jobs","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.voices.create","title":"Create voices","description":"Create voices","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.voices.delete","title":"Delete voices","description":"Delete voices","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.voices.get","title":"Get voices","description":"Get voices","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.voices.list","title":"List voices","description":"List voices","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"alloydb.backups.create","title":"Create Backup","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"alloydb.backups.createTagBinding","title":"Create Tag Binding on Backups","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"alloydb.backups.delete","title":"Delete Backup","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -604,6 +618,7 @@
 {"name":"alloydb.clusters.export","title":"Export Cluster","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"alloydb.clusters.generateClientCertificate","title":"Generate certificates from Cluster CA.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"alloydb.clusters.get","title":"Get Cluster","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"alloydb.clusters.getBackupDr","title":"Get BackupDR Cluster","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"alloydb.clusters.import","title":"Import Cluster","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"alloydb.clusters.list","title":"List Cluster","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"alloydb.clusters.listEffectiveTags","title":"List Effective Tag Bindings on Cluster","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -611,6 +626,7 @@
 {"name":"alloydb.clusters.promote","title":"Promote Cluster","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"alloydb.clusters.switchover","title":"Switchover Cluster","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"alloydb.clusters.update","title":"Update Cluster","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"alloydb.clusters.updateBackupDr","title":"Update BackupDR Cluster","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"alloydb.clusters.upgrade","title":"Upgrade Cluster","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"alloydb.databases.create","title":"Create Database in a Cluster","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"alloydb.databases.get","title":"Get Database in a Cluster","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -4752,8 +4768,8 @@
 {"name":"compute.globalForwardingRules.setLabels","stage":"GA","customRolesSupportLevel":"TESTING"}
 {"name":"compute.globalForwardingRules.setTarget","stage":"GA","customRolesSupportLevel":"TESTING"}
 {"name":"compute.globalForwardingRules.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"compute.globalFrontendSettings.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"compute.globalFrontendSettings.update","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"compute.globalFrontendSettings.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"compute.globalFrontendSettings.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.globalNetworkEndpointGroups.attachNetworkEndpoints","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.globalNetworkEndpointGroups.create","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.globalNetworkEndpointGroups.createTagBinding","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -5047,6 +5063,8 @@
 {"name":"compute.networkEndpointGroups.listEffectiveTags","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.networkEndpointGroups.listTagBindings","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.networkEndpointGroups.use","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"compute.networkLocationBindings.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"compute.networkLocationBindings.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.networkProfiles.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.networkProfiles.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.networks.access","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -5595,8 +5613,8 @@
 {"name":"compute.vmExtensionPolicies.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.vmExtensionPolicies.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.vmExtensionPolicies.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"compute.vmExtensions.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"compute.vmExtensions.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"compute.vmExtensions.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"compute.vmExtensions.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.vpnGateways.create","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.vpnGateways.createTagBinding","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"compute.vpnGateways.delete","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -5694,9 +5712,13 @@
 {"name":"config.terraformversions.get","title":"Get a Terraform Version","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"config.terraformversions.list","title":"List Terraform Versions","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.fleetPackages.create","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.fleetPackages.createTagBinding","title":"Create tag binding for fleetPackages","description":"Create tag binding for fleetPackages","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.fleetPackages.delete","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.fleetPackages.deleteTagBinding","title":"Delete tag binding for fleetPackages","description":"Delete tag binding for fleetPackages","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.fleetPackages.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.fleetPackages.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.fleetPackages.listEffectiveTags","title":"List effective tags for fleetPackages","description":"List effective tags for fleetPackages","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.fleetPackages.listTagBindings","title":"List tag bindings for fleetPackages","description":"List tag bindings for fleetPackages","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.fleetPackages.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.locations.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.locations.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -5710,9 +5732,13 @@
 {"name":"configdelivery.releases.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.releases.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.resourceBundles.create","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.resourceBundles.createTagBinding","title":"Create tag binding for resourceBundles","description":"Create tag binding for resourceBundles","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.resourceBundles.delete","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.resourceBundles.deleteTagBinding","title":"Delete tag binding for resourceBundles","description":"Delete tag binding for resourceBundles","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.resourceBundles.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.resourceBundles.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.resourceBundles.listEffectiveTags","title":"List effective tags for resourceBundles","description":"List effective tags for resourceBundles","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"configdelivery.resourceBundles.listTagBindings","title":"List tag bindings for resourceBundles","description":"List tag bindings for resourceBundles","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.resourceBundles.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.rollouts.abort","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"configdelivery.rollouts.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -8027,6 +8053,8 @@
 {"name":"discoveryengine.engines.create","title":"Create engine","description":"Create an engine","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.createEngineUserData","title":"Create Engine User Data","description":"Create Engine User Data based on End User Credentials","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.delete","title":"Delete engine","description":"Delete an engine","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"discoveryengine.engines.discoverAgents","title":"Discover agents","description":"Discover agents","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"discoveryengine.engines.discoverMcpServers","title":"Discover Mcp Servers","description":"Discover Mcp Servers","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.generateMemories","title":"Generate Memories","description":"Generate Memories based on End User Credentials","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.generatePersonalContext","title":"Generate Personal Context","description":"Generate Personal Context based on End User Credentials","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.get","title":"Get engine","description":"Get a engine under a collection","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -8034,8 +8062,12 @@
 {"name":"discoveryengine.engines.getIamPolicy","title":"Get an engine's IAM policy","description":"Get an engine's IAM policy","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.getPersonalContext","title":"Get Personal Context","description":"Get Personal Context based on End User Credentials","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.list","title":"List engines","description":"List engines under a collection","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"discoveryengine.engines.notifyProcurementContacts","title":"Notify procurement contacts","description":"Notify procurement contacts","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.pause","title":"Pause recommendation Engine","description":"Pause a recommendation engine under a collection","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.resume","title":"Resume recommendation engine","description":"Resume an engine serving config under a collection","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"discoveryengine.engines.retrieveRequestableAgent","title":"Retrieve requestable agent","description":"Retrieve requestable agent","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"discoveryengine.engines.retrieveRequestableAgents","title":"Retrieve requestable agents","description":"Retrieve requestable agents","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"discoveryengine.engines.retrieveRequestedAgents","title":"Retrieve requested agents","description":"Retrieve requested agents","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.setIamPolicy","title":"Set an engine's IAM policy","description":"Set an engine's IAM policy","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.tune","title":"Tune recommendation engine","description":"Tune an engine under a collection","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"discoveryengine.engines.update","title":"Update engine","description":"Update an engine","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -8685,15 +8717,27 @@
 {"name":"externalexposure.scanMetrics.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.affectedResources.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.affectedResources.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.exclusionWindows.createTagBinding","title":"Create tag binding for ExclusionWindows","description":"Create a tag binding on an ExclusionWindow","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.exclusionWindows.deleteTagBinding","title":"Delete tag binding for ExclusionWindows","description":"Delete a tag binding on an ExclusionWindow","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.exclusionWindows.listEffectiveTags","title":"List effective tags for ExclusionWindows","description":"List effective tags on an ExclusionWindow","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.exclusionWindows.listTagBindings","title":"List tag bindings for ExclusionWindows","description":"List tag bindings on an ExclusionWindow","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experimentTemplates.create","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experimentTemplates.createTagBinding","title":"Create tag binding for ExperimentTemplates","description":"Create a tag binding on an ExperimentTemplate","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experimentTemplates.delete","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experimentTemplates.deleteTagBinding","title":"Delete tag binding for ExperimentTemplates","description":"Delete a tag binding on an ExperimentTemplate","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experimentTemplates.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experimentTemplates.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experimentTemplates.listEffectiveTags","title":"List effective tags for ExperimentTemplates","description":"List effective tags on an ExperimentTemplate","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experimentTemplates.listTagBindings","title":"List tag bindings for ExperimentTemplates","description":"List tag bindings on an ExperimentTemplate","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experimentTemplates.update","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experiments.create","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experiments.createTagBinding","title":"Create tag binding for Experiments","description":"Create a tag binding on an Experiment","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experiments.delete","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experiments.deleteTagBinding","title":"Delete tag binding for Experiments","description":"Delete a tag binding on an Experiment","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experiments.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experiments.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experiments.listEffectiveTags","title":"List effective tags for Experiments","description":"List effective tags on an Experiment","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.experiments.listTagBindings","title":"List tag bindings for Experiments","description":"List tag bindings on an Experiment","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.experiments.update","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.locations.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.locations.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -8704,9 +8748,13 @@
 {"name":"faulttesting.validationResources.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.validationResources.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.validations.create","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.validations.createTagBinding","title":"Create tag binding for Validations","description":"Create a tag binding on a Validation","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.validations.delete","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.validations.deleteTagBinding","title":"Delete tag binding for Validations","description":"Delete a tag binding on a Validation","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.validations.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"faulttesting.validations.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.validations.listEffectiveTags","title":"List effective tags for Validations","description":"List effective tags on a Validation","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"faulttesting.validations.listTagBindings","title":"List tag bindings for Validations","description":"List tag bindings on a Validation","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"fcmdata.deliverydata.list","title":"List Delivery Data","description":"List the Delivery Data for a Firebase app.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"file.backups.create","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"file.backups.createTagBinding","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -10015,6 +10063,10 @@
 {"name":"issuerswitch.ruleMetadataValues.delete","title":"Delete RuleMetadataValues","description":"Delete RuleMetadataValues","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"issuerswitch.ruleMetadataValues.list","title":"List RuleMetadataValues","description":"List RuleMetadataValues","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"issuerswitch.rules.list","title":"List Rules","description":"List Rules","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"kokoro.builds.create","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"kokoro.builds.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"kokoro.operations.cancel","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"kokoro.operations.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"krmapihosting.krmApiHosts.create","title":"Create KrmApiHost","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"krmapihosting.krmApiHosts.createTagBinding","title":"Create Tag Bindings on KrmApiHost","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"krmapihosting.krmApiHosts.delete","title":"Delete KrmApiHost","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -10229,6 +10281,7 @@
 {"name":"lustre.operations.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"maintenance.locations.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"maintenance.locations.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"maintenance.resourceMaintenances.aggregate","title":"Aggregate resource maintenances","description":"View maintenance summaries (counts) for all resources under an organization or folder. Counts include resources in descendant projects and folders, even where the principal is denied other Maintenance permissions.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"maintenance.resourceMaintenances.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"maintenance.resourceMaintenances.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"managedflink.deployments.create","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -11204,6 +11257,11 @@
 {"name":"networkservices.endpointPolicies.get","title":"Get EndpointPolicy","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"networkservices.endpointPolicies.list","title":"List EndpointPolicies","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"networkservices.endpointPolicies.update","title":"Update EndpointPolicy","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"networkservices.extensionBindings.create","title":"Create ExtensionBinding","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"networkservices.extensionBindings.delete","title":"Delete ExtensionBinding","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"networkservices.extensionBindings.get","title":"Get ExtensionBinding","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"networkservices.extensionBindings.list","title":"List ExtensionBinding","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"networkservices.extensionBindings.update","title":"Update ExtensionBinding","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"networkservices.gateways.create","title":"Create Gateway","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"networkservices.gateways.createTagBinding","title":"Create Tag Bindings on Gateway","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"networkservices.gateways.delete","title":"Delete Gateway","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -11219,10 +11277,10 @@
 {"name":"networkservices.googleTagGatewayPolicies.get","title":"Get GoogleTagGatewayPolicy","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"networkservices.googleTagGatewayPolicies.list","title":"List GoogleTagGatewayPolicy","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"networkservices.googleTagGatewayPolicies.update","title":"Update GoogleTagGatewayPolicy","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"networkservices.googleapis.com/agentGateways.createPolicyBinding","title":"Create Policy Binding for AgentGateway","stage":"BETA","customRolesSupportLevel":"TESTING"}
-{"name":"networkservices.googleapis.com/agentGateways.deletePolicyBinding","title":"Delete Policy Binding for AgentGateway","stage":"BETA","customRolesSupportLevel":"TESTING"}
-{"name":"networkservices.googleapis.com/agentGateways.searchPolicyBindings","title":"Search Policy Bindings for AgentGateway","stage":"BETA","customRolesSupportLevel":"TESTING"}
-{"name":"networkservices.googleapis.com/agentGateways.updatePolicyBinding","title":"Update Policy Binding for AgentGateway","stage":"BETA","customRolesSupportLevel":"TESTING"}
+{"name":"networkservices.googleapis.com/agentGateways.createPolicyBinding","title":"Create Policy Binding for AgentGateway","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"networkservices.googleapis.com/agentGateways.deletePolicyBinding","title":"Delete Policy Binding for AgentGateway","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"networkservices.googleapis.com/agentGateways.searchPolicyBindings","title":"Search Policy Bindings for AgentGateway","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"networkservices.googleapis.com/agentGateways.updatePolicyBinding","title":"Update Policy Binding for AgentGateway","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"networkservices.grpcRoutes.create","title":"Create GrpcRoute","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"networkservices.grpcRoutes.delete","title":"Delete GrpcRoute","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"networkservices.grpcRoutes.get","title":"Get GrpcRoute","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -11286,6 +11344,10 @@
 {"name":"networkservices.operations.delete","title":"Delete Operation","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"networkservices.operations.get","title":"Get Operation","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"networkservices.operations.list","title":"List Operation","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"networkservices.producerExtensions.create","title":"Create ProducerExtension","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"networkservices.producerExtensions.delete","title":"Delete ProducerExtension","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"networkservices.producerExtensions.get","title":"Get ProducerExtension","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"networkservices.producerExtensions.list","title":"List ProducerExtension","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"networkservices.route_views.get","title":"Get RouteView","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"networkservices.route_views.list","title":"List RouteViews","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"networkservices.serviceBindings.create","title":"Create ServiceBinding","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -11671,13 +11733,13 @@
 {"name":"parametermanager.parameterVersions.render","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"parametermanager.parameterVersions.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"parametermanager.parameters.create","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"parametermanager.parameters.createTagBinding","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"parametermanager.parameters.createTagBinding","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"parametermanager.parameters.delete","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"parametermanager.parameters.deleteTagBinding","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"parametermanager.parameters.deleteTagBinding","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"parametermanager.parameters.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"parametermanager.parameters.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"parametermanager.parameters.listEffectiveTags","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"parametermanager.parameters.listTagBindings","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"parametermanager.parameters.listEffectiveTags","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"parametermanager.parameters.listTagBindings","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"parametermanager.parameters.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"parametermanager.templateVersions.create","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"parametermanager.templateVersions.delete","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -12850,11 +12912,15 @@
 {"name":"securesourcemanager.instances.access","title":"Access Instance","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.instances.create","title":"Create Instance","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.instances.createRepository","title":"Create repository in Instance","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"securesourcemanager.instances.createTagBinding","title":"Create Tag Bindings on Instance","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.instances.delete","title":"Delete Instance","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"securesourcemanager.instances.deleteTagBinding","title":"Delete Tag Bindings on Instance","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.instances.get","title":"Get Instance","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.instances.getIamPolicy","title":"Get IAM Policy on Instance","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.instances.linkDeveloperConnect","title":"Link Developer Connect to Instance","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.instances.list","title":"List Instance","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"securesourcemanager.instances.listEffectiveTags","title":"List Effective Tag Bindings on Instance","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"securesourcemanager.instances.listTagBindings","title":"List Tag Bindings on Instance","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.instances.setIamPolicy","title":"Set IAM Policy on Instance","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.issuecomments.create","title":"Create Issue Comment","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.issuecomments.delete","title":"Delete Issue Comment","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -12891,11 +12957,15 @@
 {"name":"securesourcemanager.pullRequests.update","title":"Update Pull Request","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.repositories.approvePullRequests","title":"Approve pull requests in a repository","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.repositories.create","title":"Create Repository","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"securesourcemanager.repositories.createTagBinding","title":"Create Tag Bindings on Repository","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.repositories.delete","title":"Delete Repository","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"securesourcemanager.repositories.deleteTagBinding","title":"Delete Tag Bindings on Repository","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.repositories.fetch","title":"Clone/fetch Repository","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.repositories.get","title":"Get Repository","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.repositories.getIamPolicy","title":"Get IAM Policy on Repository","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.repositories.list","title":"List Repository","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"securesourcemanager.repositories.listEffectiveTags","title":"List Effective Tag Bindings on Repository","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"securesourcemanager.repositories.listTagBindings","title":"List Tag Bindings on Repository","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.repositories.push","title":"Push Repository","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.repositories.readIssues","title":"Read issues in repository in UI","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"securesourcemanager.repositories.readPullRequests","title":"Read pull requests in repository in UI","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -13531,6 +13601,18 @@
 {"name":"telemetry.consumers.writeMetrics","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"telemetry.consumers.writeTraces","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"telemetry.traces.write","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"telemetrymanagement.locations.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"telemetrymanagement.locations.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"telemetrymanagement.operations.delete","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"telemetrymanagement.operations.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"telemetrymanagement.operations.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"telemetrymanagement.pipelines.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"telemetrymanagement.pipelines.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"telemetrymanagement.routes.create","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"telemetrymanagement.routes.delete","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"telemetrymanagement.routes.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"telemetrymanagement.routes.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"telemetrymanagement.routes.update","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"threatintelligence.alertdocuments.get","title":"Get Alert Document","description":"Get Alert Document","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"threatintelligence.alerts.get","title":"Get Alerts","description":"Get Alerts","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"threatintelligence.alerts.list","title":"List all Alerts","description":"List all Alerts","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
