@@ -1228,8 +1228,6 @@
 {"name":"appengine.memcache.addKey","stage":"BETA","customRolesSupportLevel":"TESTING"}
 {"name":"appengine.memcache.flush","stage":"BETA","customRolesSupportLevel":"TESTING"}
 {"name":"appengine.memcache.get","stage":"BETA","customRolesSupportLevel":"TESTING"}
-{"name":"appengine.memcache.getKey","stage":"BETA","customRolesSupportLevel":"TESTING"}
-{"name":"appengine.memcache.list","stage":"BETA","customRolesSupportLevel":"TESTING"}
 {"name":"appengine.memcache.update","stage":"BETA","customRolesSupportLevel":"TESTING"}
 {"name":"appengine.operations.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"appengine.operations.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -1242,7 +1240,6 @@
 {"name":"appengine.versions.delete","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"appengine.versions.exportAppImage","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"appengine.versions.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"appengine.versions.getFileContents","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"appengine.versions.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"appengine.versions.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"apphub.applications.create","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -1922,13 +1919,13 @@
 {"name":"biglake.tables.update","title":"Update Table","description":"Allows updating of table.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"biglake.tables.updateData","title":"Update table data","description":"Allows updating table data by receiving short-lived read+write storage credentials from the catalog.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"biglake.tables.updatePartitions","title":"Update table partitions","description":"Allows the update of partitions in a table.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"biglake.views.create","title":"Create View","description":"Allows creating of view.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"biglake.views.delete","title":"Delete View","description":"Allows deleting of view.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"biglake.views.get","title":"Get View","description":"Allows getting of view.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"biglake.views.getIamPolicy","title":"Read a view's IAM policy","description":"Allows reading a view's IAM policy.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"biglake.views.list","title":"List Views","description":"Allows listing of views.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"biglake.views.setIamPolicy","title":"Change a view's IAM policy","description":"Allows changing a view's IAM policy.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"biglake.views.update","title":"Update View","description":"Allows updating of view.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"biglake.views.create","title":"Create View","description":"Allows creating of view.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"biglake.views.delete","title":"Delete View","description":"Allows deleting of view.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"biglake.views.get","title":"Get View","description":"Allows getting of view.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"biglake.views.getIamPolicy","title":"Read a view's IAM policy","description":"Allows reading a view's IAM policy.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"biglake.views.list","title":"List Views","description":"Allows listing of views.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"biglake.views.setIamPolicy","title":"Change a view's IAM policy","description":"Allows changing a view's IAM policy.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"biglake.views.update","title":"Update View","description":"Allows updating of view.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigquery.bireservations.get","title":"Read BI reservations","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigquery.bireservations.update","title":"Update BI reservations","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigquery.capacityCommitments.create","title":"Create new capacity commitments","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
