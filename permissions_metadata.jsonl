@@ -138,6 +138,9 @@
 {"name":"aiplatform.artifacts.get","title":"Get artifact","description":"Get artifact","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.artifacts.list","title":"List artifacts","description":"List artifacts","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.artifacts.update","title":"Update artifact","description":"Update artifact","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.backtests.create","title":"Create Backtest","description":"Create Backtest","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.backtests.get","title":"Get Backtest","description":"Get Backtest","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.backtests.list","title":"List Backtests","description":"List Backtests","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.batchPredictionJobs.cancel","title":"Cancel batch prediction jobs","description":"Cancel batch prediction jobs","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.batchPredictionJobs.create","title":"Create batch prediction jobs","description":"Create batch prediction jobs","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.batchPredictionJobs.delete","title":"Delete batch prediction jobs","description":"Delete batch prediction jobs","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -150,6 +153,11 @@
 {"name":"aiplatform.cachedContents.get","title":"Get cached content","description":"Get cached content","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.cachedContents.list","title":"List cached contents","description":"List cached contents","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.cachedContents.update","title":"Update cached content","description":"Update cached content","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.claudeFiles.create","title":"Create Claude files","description":"Upload a file for use with Claude models","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.claudeFiles.delete","title":"Delete Claude files","description":"Delete a Claude file","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.claudeFiles.download","title":"Download Claude files","description":"Download the contents of a Claude file","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.claudeFiles.get","title":"Get Claude files","description":"Get the metadata for a Claude file","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"aiplatform.claudeFiles.list","title":"List Claude files","description":"List the Claude files under a project and location","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.consents.get","title":"Get consent","description":"Get consent","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.consents.update","title":"Update consent","description":"Update consent","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"aiplatform.contexts.addContextArtifactsAndExecutions","title":"Add artifacts and executions to context","description":"Add artifacts and executions to context","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -1228,6 +1236,8 @@
 {"name":"appengine.memcache.addKey","stage":"BETA","customRolesSupportLevel":"TESTING"}
 {"name":"appengine.memcache.flush","stage":"BETA","customRolesSupportLevel":"TESTING"}
 {"name":"appengine.memcache.get","stage":"BETA","customRolesSupportLevel":"TESTING"}
+{"name":"appengine.memcache.getKey","stage":"BETA","customRolesSupportLevel":"TESTING"}
+{"name":"appengine.memcache.list","stage":"BETA","customRolesSupportLevel":"TESTING"}
 {"name":"appengine.memcache.update","stage":"BETA","customRolesSupportLevel":"TESTING"}
 {"name":"appengine.operations.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"appengine.operations.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -1240,6 +1250,7 @@
 {"name":"appengine.versions.delete","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"appengine.versions.exportAppImage","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"appengine.versions.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"appengine.versions.getFileContents","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"appengine.versions.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"appengine.versions.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"apphub.applications.create","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -1919,13 +1930,13 @@
 {"name":"biglake.tables.update","title":"Update Table","description":"Allows updating of table.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"biglake.tables.updateData","title":"Update table data","description":"Allows updating table data by receiving short-lived read+write storage credentials from the catalog.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"biglake.tables.updatePartitions","title":"Update table partitions","description":"Allows the update of partitions in a table.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"biglake.views.create","title":"Create View","description":"Allows creating of view.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"biglake.views.delete","title":"Delete View","description":"Allows deleting of view.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"biglake.views.get","title":"Get View","description":"Allows getting of view.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"biglake.views.getIamPolicy","title":"Read a view's IAM policy","description":"Allows reading a view's IAM policy.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"biglake.views.list","title":"List Views","description":"Allows listing of views.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"biglake.views.setIamPolicy","title":"Change a view's IAM policy","description":"Allows changing a view's IAM policy.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"biglake.views.update","title":"Update View","description":"Allows updating of view.","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"biglake.views.create","title":"Create View","description":"Allows creating of view.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"biglake.views.delete","title":"Delete View","description":"Allows deleting of view.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"biglake.views.get","title":"Get View","description":"Allows getting of view.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"biglake.views.getIamPolicy","title":"Read a view's IAM policy","description":"Allows reading a view's IAM policy.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"biglake.views.list","title":"List Views","description":"Allows listing of views.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"biglake.views.setIamPolicy","title":"Change a view's IAM policy","description":"Allows changing a view's IAM policy.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"biglake.views.update","title":"Update View","description":"Allows updating of view.","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigquery.bireservations.get","title":"Read BI reservations","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigquery.bireservations.update","title":"Update BI reservations","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"bigquery.capacityCommitments.create","title":"Create new capacity commitments","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -7674,6 +7685,7 @@
 {"name":"developerconnect.connections.processGitHubAppCreationCallback","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"developerconnect.connections.processGitHubOAuthCallback","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"developerconnect.connections.update","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"developerconnect.connections.use","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"developerconnect.deploymentEvents.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"developerconnect.deploymentEvents.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"developerconnect.gitRepositoryLinks.addPullRequestComment","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
@@ -7695,6 +7707,7 @@
 {"name":"developerconnect.gitRepositoryLinks.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"developerconnect.gitRepositoryLinks.modifyPullRequest","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"developerconnect.gitRepositoryLinks.openPullRequest","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"developerconnect.gitRepositoryLinks.use","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"developerconnect.insightsConfigs.create","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"developerconnect.insightsConfigs.delete","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"developerconnect.insightsConfigs.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -11420,19 +11433,6 @@
 {"name":"notebooks.operations.delete","title":"Delete Operation","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"notebooks.operations.get","title":"Get Operation","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"notebooks.operations.list","title":"List Operation","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"notebooks.runtimes.create","title":"Create runtime","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"notebooks.runtimes.delete","title":"Delete runtime","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"notebooks.runtimes.diagnose","title":"Diagnose runtime","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"notebooks.runtimes.get","title":"Get runtime","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"notebooks.runtimes.getIamPolicy","title":"Get IAM Policy on runtime","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"notebooks.runtimes.list","title":"List runtimes","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"notebooks.runtimes.reset","title":"Reset runtime","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"notebooks.runtimes.setIamPolicy","title":"Set IAM Policy on runtime","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"notebooks.runtimes.start","title":"Start runtime","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"notebooks.runtimes.stop","title":"Stop runtime","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"notebooks.runtimes.switch","title":"Switch runtime","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"notebooks.runtimes.update","title":"Update runtime","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"notebooks.runtimes.upgrade","title":"Upgrade runtime to latest version","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"notebooks.schedules.create","title":"Create schedule","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"notebooks.schedules.delete","title":"Delete schedule","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"notebooks.schedules.get","title":"Get schedule","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -13192,6 +13192,8 @@
 {"name":"servicehealth.artifacts.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"servicehealth.events.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"servicehealth.events.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"servicehealth.impacts.get","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"servicehealth.impacts.list","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"servicehealth.locations.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"servicehealth.locations.list","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"servicehealth.organizationEvents.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
@@ -13690,12 +13692,12 @@
 {"name":"translationhub.portals.get","title":"Get portal","description":"Get portal","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"translationhub.portals.list","title":"List portals","description":"List portals","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"translationhub.portals.update","title":"Update portal","description":"Update portal","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"universalledger.endpoints.get","title":"Get endpoint metadata","description":"Get endpoint metadata","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"universalledger.endpoints.list","title":"List endpoints","description":"List endpoints","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"universalledger.endpoints.readNetwork","title":"Read from network via endpoint","description":"Read data from the network via an endpoint","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"universalledger.endpoints.submit","title":"Submit transaction to network via endpoint","description":"Submit a transaction to the network via an endpoint","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"universalledger.locations.get","title":"Get location","description":"Get details of a location","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
-{"name":"universalledger.locations.list","title":"List locations","description":"List locations endpoints can be created in","stage":"BETA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"universalledger.endpoints.get","title":"Get endpoint metadata","description":"Get endpoint metadata","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"universalledger.endpoints.list","title":"List endpoints","description":"List endpoints","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"universalledger.endpoints.readNetwork","title":"Read from network via endpoint","description":"Read data from the network via an endpoint","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"universalledger.endpoints.submit","title":"Submit transaction to network via endpoint","description":"Submit a transaction to the network via an endpoint","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"universalledger.locations.get","title":"Get location","description":"Get details of a location","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
+{"name":"universalledger.locations.list","title":"List locations","description":"List locations endpoints can be created in","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"vectorsearch.collections.create","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"vectorsearch.collections.delete","stage":"GA","customRolesSupportLevel":"SUPPORTED"}
 {"name":"vectorsearch.collections.get","stage":"GA","customRolesSupportLevel":"SUPPORTED"}

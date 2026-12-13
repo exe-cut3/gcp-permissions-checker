@@ -138,6 +138,9 @@ aiplatform.artifacts.delete
 aiplatform.artifacts.get
 aiplatform.artifacts.list
 aiplatform.artifacts.update
+aiplatform.backtests.create
+aiplatform.backtests.get
+aiplatform.backtests.list
 aiplatform.batchPredictionJobs.cancel
 aiplatform.batchPredictionJobs.create
 aiplatform.batchPredictionJobs.delete
@@ -150,6 +153,11 @@ aiplatform.cachedContents.delete
 aiplatform.cachedContents.get
 aiplatform.cachedContents.list
 aiplatform.cachedContents.update
+aiplatform.claudeFiles.create
+aiplatform.claudeFiles.delete
+aiplatform.claudeFiles.download
+aiplatform.claudeFiles.get
+aiplatform.claudeFiles.list
 aiplatform.consents.get
 aiplatform.consents.update
 aiplatform.contexts.addContextArtifactsAndExecutions
@@ -1228,6 +1236,8 @@ appengine.instances.list
 appengine.memcache.addKey
 appengine.memcache.flush
 appengine.memcache.get
+appengine.memcache.getKey
+appengine.memcache.list
 appengine.memcache.update
 appengine.operations.get
 appengine.operations.list
@@ -1240,6 +1250,7 @@ appengine.versions.create
 appengine.versions.delete
 appengine.versions.exportAppImage
 appengine.versions.get
+appengine.versions.getFileContents
 appengine.versions.list
 appengine.versions.update
 apphub.applications.create
@@ -7674,6 +7685,7 @@ developerconnect.connections.listTagBindings
 developerconnect.connections.processGitHubAppCreationCallback
 developerconnect.connections.processGitHubOAuthCallback
 developerconnect.connections.update
+developerconnect.connections.use
 developerconnect.deploymentEvents.get
 developerconnect.deploymentEvents.list
 developerconnect.gitRepositoryLinks.addPullRequestComment
@@ -7695,6 +7707,7 @@ developerconnect.gitRepositoryLinks.gitProxyWrite
 developerconnect.gitRepositoryLinks.list
 developerconnect.gitRepositoryLinks.modifyPullRequest
 developerconnect.gitRepositoryLinks.openPullRequest
+developerconnect.gitRepositoryLinks.use
 developerconnect.insightsConfigs.create
 developerconnect.insightsConfigs.delete
 developerconnect.insightsConfigs.get
@@ -11420,19 +11433,6 @@ notebooks.operations.cancel
 notebooks.operations.delete
 notebooks.operations.get
 notebooks.operations.list
-notebooks.runtimes.create
-notebooks.runtimes.delete
-notebooks.runtimes.diagnose
-notebooks.runtimes.get
-notebooks.runtimes.getIamPolicy
-notebooks.runtimes.list
-notebooks.runtimes.reset
-notebooks.runtimes.setIamPolicy
-notebooks.runtimes.start
-notebooks.runtimes.stop
-notebooks.runtimes.switch
-notebooks.runtimes.update
-notebooks.runtimes.upgrade
 notebooks.schedules.create
 notebooks.schedules.delete
 notebooks.schedules.get
@@ -13192,6 +13192,8 @@ servicehealth.artifacts.get
 servicehealth.artifacts.list
 servicehealth.events.get
 servicehealth.events.list
+servicehealth.impacts.get
+servicehealth.impacts.list
 servicehealth.locations.get
 servicehealth.locations.list
 servicehealth.organizationEvents.get
