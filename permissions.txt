@@ -1236,8 +1236,6 @@ appengine.instances.list
 appengine.memcache.addKey
 appengine.memcache.flush
 appengine.memcache.get
-appengine.memcache.getKey
-appengine.memcache.list
 appengine.memcache.update
 appengine.operations.get
 appengine.operations.list
@@ -1250,7 +1248,6 @@ appengine.versions.create
 appengine.versions.delete
 appengine.versions.exportAppImage
 appengine.versions.get
-appengine.versions.getFileContents
 appengine.versions.list
 appengine.versions.update
 apphub.applications.create
@@ -3446,10 +3443,6 @@ cloudasset.assets.exportFirebaseProjects
 cloudasset.assets.exportFirestoreDatabases
 cloudasset.assets.exportGKEHubFeatures
 cloudasset.assets.exportGKEHubMemberships
-cloudasset.assets.exportGameservicesGameServerClusters
-cloudasset.assets.exportGameservicesGameServerConfigs
-cloudasset.assets.exportGameservicesGameServerDeployments
-cloudasset.assets.exportGameservicesRealms
 cloudasset.assets.exportGkeBackupBackupPlans
 cloudasset.assets.exportGkeBackupBackups
 cloudasset.assets.exportGkeBackupRestorePlans
@@ -3720,10 +3713,6 @@ cloudasset.assets.listFirebaseProjects
 cloudasset.assets.listFirestoreDatabases
 cloudasset.assets.listGKEHubFeatures
 cloudasset.assets.listGKEHubMemberships
-cloudasset.assets.listGameservicesGameServerClusters
-cloudasset.assets.listGameservicesGameServerConfigs
-cloudasset.assets.listGameservicesGameServerDeployments
-cloudasset.assets.listGameservicesRealms
 cloudasset.assets.listGkeBackupBackupPlans
 cloudasset.assets.listGkeBackupBackups
 cloudasset.assets.listGkeBackupRestorePlans
@@ -9281,6 +9270,8 @@ geminidataanalytics.dataAgents.update
 geminidataanalytics.locations.chat
 geminidataanalytics.locations.get
 geminidataanalytics.locations.list
+geminidataanalytics.locations.queryData
+geminidataanalytics.locations.suggestContext
 geminidataanalytics.locations.useDataEngineeringAgent
 geminidataanalytics.operations.cancel
 geminidataanalytics.operations.delete
